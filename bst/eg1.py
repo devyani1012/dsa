@@ -105,8 +105,7 @@ class BST:
 
 # Main Program
 tree = BST()
-
-values = [100, 10, 450, 4, 65, 300, 500]
+values = [75, 40, 100, 20, 55, 90, 120]
 
 for value in values:
     tree.root = tree.insert(tree.root, value)

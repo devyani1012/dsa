@@ -19,11 +19,13 @@ class BST:
             if new_node.data < temp.data:
                 if temp.left is None:
                     temp.left = new_node
+                    print(new_node.data,end=" ")
                     return
                 temp = temp.left
             else:
                 if temp.right is None:
                     temp.right = new_node
+                    print(new_node.data,end=" ")
                     return
                 temp = temp.right
 

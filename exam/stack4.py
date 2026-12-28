@@ -17,6 +17,7 @@ class stack:
         else:
             temp=self.top
             print("pop element is ",temp.data)
+            self.top=temp.next
             temp=None
 
     def peek(self):
@@ -55,7 +56,8 @@ s.push(node(10))
 s.push(node(20))
 s.push(node(30))
 s.print()
-s.pop()
+
 s.peek()
 s.count()
+s.pop()
 s.search(50)

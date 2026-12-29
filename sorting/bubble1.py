@@ -19,7 +19,7 @@ def binary_sort(arr,key):
         else:
             high= mid -1
     return -1
-arr=[45, 12, 78, 23, 9, 56]
+arr=[45, 12, 78, 23, 9, 56,70]
 print("original arr:",arr)
 
 bubble_sort(arr)

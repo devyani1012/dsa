@@ -22,7 +22,7 @@ n = int(input("Enter number of elements: "))
 
 arr = []
 
-for i in range(7):
+for i in range(n):
     value = int(input("Enter element: "))
     arr.append(value)
 
